@@ -1,0 +1,176 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;background-color: #ebe8e8;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+    width: 80%;           /* Keeps the container centered and neat */
+    margin: auto;
+    display: flex;        /* This forces the images into a row */
+    flex-direction: row;  /* Ensures they go left-to-right */
+    justify-content: center; /* Centers the images inside the 80% width */
+    align-items: center;  /* Keeps them level vertically */
+    gap: 15px;           /* Puts a clean space between them */
+    overflow: hidden;     /* Keeps "stray" pixels from causing scrollbars */
+}
+
+.container img {
+    /* This is the part you were missing! */
+    width: 50%;           /* Adjust this % so they all fit (3 images = 30% each) */
+    max-width: 300px;     /* Optional: Stops them from getting TOO big on huge screens */
+    height: auto;         /* Keeps them from looking stretched */
+}
+
+ul{
+    margin:0;
+    padding:0;
+}
+.button_1{
+    height: 38px;
+    background: #e8491d;
+    border: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color:white;
+}
+.dark{
+    padding: 15px;
+    background: #35424a;
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+/* Header*/
+header{
+    background: #35424a;
+    color: #fff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #e8491d 3px solid;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+header .highlight, header .current a{
+    color:#e8491d;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+header li{
+    float: left;
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header #branding{
+    float: left;
+}
+
+header #branding h1{
+    margin: 0;
+}
+
+header nav{
+    float: right;
+    margin-top: 10px;
+}
+
+header a:hover{
+     color:#cccccc;
+     font-weight: bold;
+}
+/* Showcase*/
+
+#showcase{
+    
+    background: url('../images/showcase2.webp') no-repeat;
+    text-align: center;
+    color: #ffffff;
+    min-height: 70vh;
+    width: 100%;
+    background-size: cover;
+}
+
+#showcase h1{
+    margin-top: 100px;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+#showcase p{
+    font-size: 20px;
+}
+/*Newsletter*/
+
+#Newsletter{
+    padding: 15px;
+    color: white;
+    background: #35424a;
+}
+
+#Newsletter h1{
+    float: left;
+}
+#Newsletter form{
+    float: right;
+    margin-top: 15px;
+}
+#Newsletter input[type="email"]{
+    padding: 4px;
+    height: 25px;
+    width: 250px;
+}
+
+/* Boxes */
+#boxes{
+    margin-top: 20px;
+}
+
+#boxes .box{
+    float: left;
+    text-align: center;
+    width: 30%;
+    padding:10px;
+}
+
+#boxes.box img{
+    width:20px;
+    
+
+}
+/*sidebar*/
+aside#sidebar{
+    float: right;
+    width: 30%;
+    margin-top: 10px;
+}
+/*main-col*/
+article#main-col{
+    float: left;
+    width: 65%;
+}
+
+footer{
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #e8491d;
+    text-align: center;
+}
+
+
